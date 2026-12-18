@@ -434,6 +434,44 @@
     }
 
   </style>
+
+<style id="voltex-monitor-card-position-correction">
+/* FINAL FIX: keep the live-monitoring card inside the image panel on the RIGHT. */
+.hero-redesign .hero-visual-new {
+  position: relative !important;
+}
+.hero-redesign .hero-visual-new .hero-monitor-card {
+  position: absolute !important;
+  top: 24px !important;
+  right: 24px !important;
+  left: auto !important;
+  bottom: auto !important;
+  width: 280px !important;
+  max-width: calc(100% - 48px) !important;
+  box-sizing: border-box !important;
+  z-index: 10 !important;
+}
+@media (max-width: 1050px) {
+  .hero-redesign .hero-visual-new .hero-monitor-card {
+    top: 18px !important; right: 18px !important; left: auto !important;
+    width: 260px !important; max-width: calc(100% - 36px) !important;
+  }
+}
+@media (max-width: 820px) {
+  .hero-redesign .hero-visual-new .hero-monitor-card {
+    top: 18px !important; right: 18px !important; left: auto !important;
+    bottom: auto !important; width: 280px !important;
+    max-width: calc(100% - 36px) !important;
+  }
+}
+@media (max-width: 560px) {
+  .hero-redesign .hero-visual-new .hero-monitor-card {
+    top: 12px !important; right: 12px !important; left: auto !important;
+    bottom: auto !important; width: 220px !important;
+    max-width: calc(100% - 24px) !important;
+  }
+}
+</style>
 </head>
 <body>
   <div class="topbar">
