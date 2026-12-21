@@ -169,6 +169,79 @@ footer{background:#04162d;color:#d9e8f8;padding:55px 0 0}.footer-grid{display:gr
 @media(max-width:700px){.who-needs-camera{padding:58px 0}.who-needs-layout{grid-template-columns:1fr;gap:25px}.who-needs-visual{min-height:300px;order:1}.who-needs-content{order:2}.who-needs-visual img{height:290px}.who-visual-caption{bottom:0;left:4%}.who-needs-content h2{font-size:34px}.who-use-cases{grid-template-columns:1fr 1fr}}
 @media(max-width:440px){.who-needs-visual{min-height:250px}.who-needs-visual img{height:245px}.who-use-cases{grid-template-columns:1fr}.who-use-cases article{padding:12px}.who-needs-content h2{font-size:30px}}
 
+
+/* ===== GLOBAL BRAND TYPOGRAPHY SYSTEM: consistent across every section ===== */
+:root{
+  --vx-font-family: "Inter", "Segoe UI", Arial, sans-serif;
+  --vx-heading: #102a43;
+  --vx-body: #526579;
+  --vx-muted: #718397;
+  --vx-accent: #0789b5;
+  --vx-accent-dark: #076c98;
+}
+html,body,body *:not(svg):not(path):not(i):not(.icon):not([class*="icon"]){
+  font-family:var(--vx-font-family) !important;
+}
+body{
+  color:var(--vx-body) !important;
+  font-size:15px !important;
+  line-height:1.65 !important;
+  -webkit-font-smoothing:antialiased;
+  text-rendering:optimizeLegibility;
+}
+h1,h2,h3,h4,h5,h6,
+.section-title,.section-heading,.section-heading h2,
+.google-reviews-title,.service-areas-copy h2,.who-needs-content h2{
+  font-family:var(--vx-font-family) !important;
+  color:var(--vx-heading) !important;
+  font-weight:750 !important;
+  line-height:1.2 !important;
+  letter-spacing:-.55px !important;
+}
+h1{font-size:clamp(36px,4.4vw,54px) !important;line-height:1.08 !important}
+h2,.google-reviews-title,.service-areas-copy h2,.who-needs-content h2{
+  font-size:clamp(29px,3.2vw,38px) !important;
+}
+h3{font-size:19px !important}
+h4{font-size:16px !important}
+p,li,label,.section-description,.lead,.description{
+  color:var(--vx-body);
+  font-size:15px;
+  line-height:1.7 !important;
+}
+small,.muted,.meta,.product-category,.product-sku{
+  color:var(--vx-muted);
+}
+a{font-family:var(--vx-font-family) !important}
+button,input,select,textarea{
+  font-family:var(--vx-font-family) !important;
+}
+button,.button,.btn,.add-cart,.service-areas-cta,.who-needs-button{
+  font-weight:700 !important;
+  letter-spacing:.05px;
+}
+.section-kicker,.service-areas-eyebrow,.who-needs-kicker{
+  font-family:var(--vx-font-family) !important;
+  font-weight:800 !important;
+  letter-spacing:1.4px !important;
+}
+.google-review-card p,.who-use-cases p,.service-areas-national small{
+  font-size:13px !important;
+  line-height:1.6 !important;
+}
+.product-card h3,.service-card h3{
+  font-size:17px !important;
+  line-height:1.35 !important;
+}
+@media(max-width:760px){
+  body,p,li,label,.section-description,.lead,.description{font-size:14px !important}
+  h1{font-size:clamp(31px,8vw,42px) !important}
+  h2,.google-reviews-title,.service-areas-copy h2,.who-needs-content h2{
+    font-size:clamp(27px,7vw,33px) !important;
+  }
+  h3{font-size:17px !important}
+}
+
 </style>
 </head>
 <body>
