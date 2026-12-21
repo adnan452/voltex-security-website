@@ -59,6 +59,42 @@ footer{background:#04162d;color:#d9e8f8;padding:55px 0 0}.footer-grid{display:gr
 @media(max-width:760px){.product-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:430px){.product-grid{grid-template-columns:1fr 1fr;gap:10px}.product-card{padding:9px}.product-card img{height:130px}.product-card h3{font-size:12px}.product-actions{flex-wrap:wrap}}
 
+
+/* Google Reviews layout inspired by the supplied reference screenshot */
+.google-reviews-section{background:#f2f3fa;padding:64px 0 58px;overflow:hidden}
+.google-reviews-title{text-align:center;font-size:clamp(30px,4vw,44px);font-weight:800;color:#101827;letter-spacing:-1.5px;margin:0 0 34px}
+.google-reviews-layout{display:grid;grid-template-columns:280px minmax(0,1fr);gap:34px;align-items:center}
+.google-review-summary{padding:14px 10px 14px 0}
+.voltex-review-brand{display:flex;align-items:center;gap:16px}
+.voltex-review-brand img{width:64px;height:64px;object-fit:contain;flex:0 0 64px}
+.voltex-review-brand h3{font-size:15px;line-height:1.35;font-weight:800;color:#101827;margin:0}
+.summary-stars{color:#f5bd00;font-size:25px;letter-spacing:-1px;margin:12px 0 2px 80px}
+.review-total{margin:0 0 14px 80px;color:#111827;font-size:14px;font-weight:500}
+.write-review-btn{display:inline-block;margin-left:80px;border:1px solid #777;background:white;border-radius:5px;color:#111;padding:9px 16px;font-size:12px;font-weight:700;text-decoration:none}
+.google-review-carousel{position:relative;min-width:0;padding:0 8px}
+.google-review-viewport{overflow:hidden}
+.google-review-track{display:flex;gap:16px;transition:transform .45s ease}
+.google-review-card{flex:0 0 calc((100% - 32px)/3);min-width:0;min-height:236px;background:#fff;border:1px solid #d8dbe2;border-radius:13px;padding:19px 20px 17px;box-shadow:0 2px 5px rgba(15,23,42,.025)}
+.reviewer-row{display:flex;align-items:center;gap:12px;margin-bottom:10px}
+.reviewer-avatar{width:40px;height:40px;flex:0 0 40px;border-radius:50%;background:#e6e7e9;color:#b8bdc3;display:grid;place-items:center;font-size:24px;position:relative}
+.reviewer-avatar:after{content:"";position:absolute;width:16px;height:7px;border-radius:100% 100% 50% 50%;background:#c4c8cc;bottom:8px;left:12px}
+.reviewer-info{display:flex;flex-direction:column;min-width:0}
+.reviewer-info strong{font-size:15px;color:#111827;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.reviewer-info span{font-size:12px;color:#777}
+.google-mark{margin-left:auto;font-size:23px;font-weight:900;font-family:Arial;background:conic-gradient(from -45deg,#4285f4 0 25%,#34a853 25% 50%,#fbbc05 50% 75%,#ea4335 75%);background-clip:text;-webkit-background-clip:text;color:transparent}
+.review-stars{font-size:19px;letter-spacing:-1px;color:#f5bd00;margin:1px 0 8px}
+.review-stars span{color:#4285f4;font-size:15px;margin-left:5px}
+.google-review-card p{font-size:14px;line-height:1.5;color:#111827;margin:0 0 9px;min-height:63px}
+.google-review-card>a{font-size:13px;color:#929292;text-decoration:none}
+.google-review-card>a:hover{text-decoration:underline;color:#1769aa}
+.google-review-arrow{position:absolute;z-index:2;top:43%;width:34px;height:34px;border-radius:50%;border:1px solid #d6d8dd;background:#fff;color:#555;font-size:25px;line-height:25px;cursor:pointer;box-shadow:0 2px 7px #0000000d}
+.review-prev{left:-9px}.review-next{right:-9px}
+.google-review-dots{display:flex;justify-content:center;gap:7px;margin-top:18px}
+.google-review-dot{width:7px;height:7px;border:0;border-radius:50%;background:#c5cbd4;padding:0;cursor:pointer}
+.google-review-dot.active{width:20px;border-radius:8px;background:#1769aa}
+@media(max-width:900px){.google-reviews-layout{grid-template-columns:1fr;gap:24px}.google-review-summary{text-align:center;padding:0}.voltex-review-brand{justify-content:center;max-width:470px;margin:auto}.summary-stars,.review-total,.write-review-btn{margin-left:0}.google-review-card{flex-basis:calc((100% - 16px)/2)}}
+@media(max-width:600px){.google-reviews-section{padding:46px 0}.google-reviews-title{margin-bottom:25px}.google-review-card{flex-basis:100%;min-height:220px}.google-review-carousel{padding:0 12px}.review-prev{left:-2px}.review-next{right:-2px}.voltex-review-brand{text-align:left}.voltex-review-brand h3{font-size:13px}}
+
 </style>
 </head>
 <body>
@@ -164,9 +200,64 @@ footer{background:#04162d;color:#d9e8f8;padding:55px 0 0}.footer-grid{display:gr
   <div class="product-actions"><a class="text-link" href="#contact">Quick View</a><button class="add-cart">Add to Cart</button></div>
 </article>
 </div></div></div></section>
-<section class="about" id="about"><div class="container about-layout"><div class="about-photo"><img src="https://voltexsecurity.com/wp-content/uploads/h4-banner-1-5.png" alt="Modern commercial building"><div class="experience"><strong>24/7</strong>Security mindset</div></div><div class="about-copy"><span class="section-kicker">Who we are</span><h2>About Voltex Security</h2><p>We provide advanced security solutions, high-quality CCTV cameras, alarm systems and professional installation services for homes and businesses.</p><p>Our mission is to help keep you safe with reliable technology, thoughtful service and solutions designed around your property.</p><ul class="check-list"><li>Quality security products</li><li>Professional installation</li><li>Expert technical support</li><li>Solutions built around you</li></ul><a class="btn btn-yellow" href="#contact">Learn More →</a></div></div></section>
+<section class="about" id="about"><div class="container about-layout"><div class="about-photo"><img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1000&q=85" alt="Modern commercial building"><div class="experience"><strong>24/7</strong>Security mindset</div></div><div class="about-copy"><span class="section-kicker">Who we are</span><h2>About Voltex Security</h2><p>We provide advanced security solutions, high-quality CCTV cameras, alarm systems and professional installation services for homes and businesses.</p><p>Our mission is to help keep you safe with reliable technology, thoughtful service and solutions designed around your property.</p><ul class="check-list"><li>Quality security products</li><li>Professional installation</li><li>Expert technical support</li><li>Solutions built around you</li></ul><a class="btn btn-yellow" href="#contact">Learn More →</a></div></div></section>
 <section class="features"><div class="container"><div class="section-head"><span class="section-kicker">Plan your protection</span><h2>Security That Works Smarter</h2><p>Thoughtful technology and careful planning help make every installation more effective.</p></div><div class="feature-grid"><article class="feature-card"><div class="feature-icon">▣</div><h3>Vehicle & License Plate Recognition</h3><p>Accurately identify vehicles and support no-plate detection to help enhance awareness and safety in rural and remote areas.</p></article><article class="feature-card"><div class="feature-icon">☼</div><h3>Flexible Solar-Powered Deployment</h3><p>Solar power and 4G LTE connectivity create an all-in-one solution that can reduce infrastructure requirements.</p></article><article class="feature-card"><div class="feature-icon">⌖</div><h3>Why Is Camera Placement Important?</h3><p>Proper placement helps cover key areas and reduce blind spots. We assess entrances, driveways, hallways and outdoor perimeters.</p></article></div></div></section>
-<section class="areas-reviews" id="areas"><div class="container two-col"><div class="panel"><span class="section-kicker">Where we work</span><h3>Our Service Areas</h3><p>Camera installation services across Houston and surrounding communities.</p><div class="area-tags"><span>Houston</span><span>League City</span><span>Pasadena</span><span>Pearland</span><span>Sugar Land</span><span>Baytown</span><span>Conroe</span><span>Deer Park</span><span>Friendswood</span><span>Galveston</span><span>Lake Jackson</span><span>La Porte</span><span>Missouri City</span></div><p style="margin:18px 0 0">Security equipment sales available across the United States.</p></div><div class="panel"><span class="section-kicker">Customer feedback</span><h3>Google Reviews</h3><p>Trusted by customers for service, support and security solutions.</p><div class="review-top"><div class="google-g">G</div><div><div class="rating">4.9 / 5 <small>Customer satisfaction</small></div><div class="stars">★★★★★</div></div></div><div class="review-quote">“Excellent service! Professional installation and great support. The team made the process simple and helped us choose the right solution.”<b>— Customer Review</b></div></div></div></section>
+
+<section class="areas-reviews" id="areas">
+  <div class="container">
+    <div class="panel service-area-panel">
+      <span class="section-kicker">Where we work</span>
+      <h3>Our Service Areas</h3>
+      <p>Camera installation services across Houston and surrounding communities.</p>
+      <div class="area-tags"><span>Houston</span><span>League City</span><span>Pasadena</span><span>Pearland</span><span>Sugar Land</span><span>Baytown</span><span>Conroe</span><span>Deer Park</span><span>Friendswood</span><span>Galveston</span><span>Lake Jackson</span><span>La Porte</span><span>Missouri City</span></div>
+      <p style="margin:18px 0 0">Security equipment sales available across the United States.</p>
+    </div>
+  </div>
+</section>
+<section class="google-reviews-section" id="reviews">
+  <div class="container">
+    <h2 class="google-reviews-title">Google Review</h2>
+    <div class="google-reviews-layout">
+      <aside class="google-review-summary">
+        <div class="voltex-review-brand">
+          <img src="https://voltexsecurity.com/wp-content/uploads/cropped-400PngdpiLogo-1-scaled-1.png" alt="Voltex Security logo">
+          <h3>Voltex Security Systems – Surveillance Camera Installation Houston</h3>
+        </div>
+        <div class="summary-stars" aria-label="Five stars">★★★★★</div>
+        <p class="review-total">105 Google reviews</p>
+        <a class="write-review-btn" href="https://www.google.com/search?q=Voltex+Security+Systems+Houston+Google+reviews" target="_blank" rel="noopener">Write a review</a>
+      </aside>
+      <div class="google-review-carousel">
+        <button class="google-review-arrow review-prev" type="button" aria-label="Previous reviews">‹</button>
+        <div class="google-review-viewport">
+          <div class="google-review-track">
+            <article class="google-review-card">
+              <div class="reviewer-row"><div class="reviewer-avatar">●</div><div class="reviewer-info"><strong>Chana Jakob</strong><span>10 months ago</span></div><b class="google-mark">G</b></div>
+              <div class="review-stars">★★★★★ <span>✿</span></div>
+              <p>10/10 !! I had my Building Access Control Systems installed today and it couldn't have gone better. Ray was very...</p>
+              <a href="https://www.google.com/search?q=Voltex+Security+Systems+Houston+Google+reviews" target="_blank" rel="noopener">Read more</a>
+            </article>
+            <article class="google-review-card">
+              <div class="reviewer-row"><div class="reviewer-avatar">●</div><div class="reviewer-info"><strong>Renee Dominic</strong><span>10 months ago</span></div><b class="google-mark">G</b></div>
+              <div class="review-stars">★★★★★ <span>✿</span></div>
+              <p>A true professional that does amazing work of the highest quality. I hired Ray to solve my smart home / internet...</p>
+              <a href="https://www.google.com/search?q=Voltex+Security+Systems+Houston+Google+reviews" target="_blank" rel="noopener">Read more</a>
+            </article>
+
+            <article class="google-review-card">
+              <div class="reviewer-row"><div class="reviewer-avatar">●</div><div class="reviewer-info"><strong>Google Customer</strong><span>Customer review</span></div><b class="google-mark">G</b></div>
+              <div class="review-stars">★★★★★ <span>✿</span></div>
+              <p>Visit the Voltex Security Google review page to read more customer feedback and experiences.</p>
+              <a href="https://www.google.com/search?q=Voltex+Security+Systems+Houston+Google+reviews" target="_blank" rel="noopener">Read more</a>
+            </article>
+          </div>
+        </div>
+        <button class="google-review-arrow review-next" type="button" aria-label="Next reviews">›</button>
+        <div class="google-review-dots" aria-label="Review slides"></div>
+      </div>
+    </div>
+  </div>
+</section>
 <section class="faq" id="faq"><div class="container"><div class="section-head"><span class="section-kicker">Need to know</span><h2>Frequently Asked Questions</h2><p>Find answers to common questions about our products and services.</p></div><div class="faq-wrap">
 <div class="faq-item active"><button class="faq-question"><span>Do you offer security system installation services?</span><span>−</span></button><div class="faq-answer">Yes. We provide professional installation for supported security camera, access control, alarm and intercom systems. Contact us to discuss your property and requirements.</div></div>
 <div class="faq-item"><button class="faq-question"><span>Can I purchase security equipment online?</span><span>+</span></button><div class="faq-answer">Yes. Browse our featured products or contact our team for help selecting equipment for your application.</div></div>
@@ -236,6 +327,39 @@ document.getElementById('year').textContent=new Date().getFullYear();
   viewport.addEventListener('mouseleave', restart);
   viewport.addEventListener('focusin', () => clearInterval(timer));
   viewport.addEventListener('focusout', restart);
+})();
+
+
+// Google review cards carousel
+(() => {
+  const track = document.querySelector('.google-review-track');
+  const viewport = document.querySelector('.google-review-viewport');
+  const dots = document.querySelector('.google-review-dots');
+  if (!track || !viewport || !dots) return;
+  const cards = Array.from(track.children);
+  let index = 0;
+  const visible = () => window.innerWidth <= 600 ? 1 : (window.innerWidth <= 900 ? 2 : 3);
+  const max = () => Math.max(0, cards.length - visible());
+  const step = () => cards[0].getBoundingClientRect().width + (parseFloat(getComputedStyle(track).gap) || 0);
+  function renderDots(){
+    dots.innerHTML = '';
+    cards.forEach((_,i)=>{
+      const b=document.createElement('button');
+      b.className='google-review-dot'+(i===index?' active':'');
+      b.type='button'; b.setAttribute('aria-label','Show review '+(i+1));
+      b.addEventListener('click',()=>{index=Math.min(i,max());update();});
+      dots.appendChild(b);
+    });
+  }
+  function update(){
+    index=Math.max(0,Math.min(index,max()));
+    track.style.transform=`translateX(${-index*step()}px)`;
+    dots.querySelectorAll('button').forEach((b,i)=>b.classList.toggle('active',i===index));
+  }
+  document.querySelector('.review-next')?.addEventListener('click',()=>{index=index>=max()?0:index+1;update();});
+  document.querySelector('.review-prev')?.addEventListener('click',()=>{index=index<=0?max():index-1;update();});
+  window.addEventListener('resize',()=>{renderDots();update();});
+  renderDots();update();
 })();
 
 </script>
